@@ -198,6 +198,75 @@
                 padding: 60px 0;
             }
         }
+        
+/* SERVICE PAGE HEADER AND FOOTER FIXES */
+
+/* Let's Talk button */
+.site-header .nav-cta {
+    background: #173b67;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.site-header .nav-cta:hover {
+    background: #24558b;
+    color: #ffffff;
+}
+
+/* Footer logo */
+.site-footer .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.site-footer .logo-mark {
+    background: #ffffff;
+    color: #173b67;
+}
+
+.site-footer .logo-name {
+    color: #ffffff;
+}
+
+/* Footer layout */
+.site-footer .footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* Explore section alignment */
+.site-footer .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 12px;
+}
+
+.site-footer .footer-links span {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.site-footer .footer-links a {
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .site-footer .footer-main {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
     </style>
 </head>
 
