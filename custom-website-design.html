@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get a professionally designed custom website tailored to your brand and business goals. LayoutSites creates modern, responsive websites.">
+    <title>Custom Website Design | LayoutSites</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .service-hero {
+            padding: 100px 0 90px;
+            background: #f4f7fb;
+        }
+
+        .service-hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .service-hero h1 {
+            font-size: clamp(38px, 5vw, 62px);
+            line-height: 1.12;
+            margin: 18px 0;
+            color: #142d4e;
+        }
+
+        .service-hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #596579;
+            max-width: 570px;
+        }
+
+        .service-hero-image img {
+            width: 100%;
+            border-radius: 18px;
+            display: block;
+            box-shadow: 0 20px 45px rgba(20, 45, 78, 0.12);
+        }
+
+        .service-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 27px;
+            background: #173b67;
+            color: #fff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .service-button:hover {
+            background: #24558b;
+            transform: translateY(-3px);
+        }
+
+        .service-detail-section {
+            padding: 85px 0;
+        }
+
+        .service-detail-heading {
+            max-width: 720px;
+            margin: 0 auto 45px;
+            text-align: center;
+        }
+
+        .service-detail-heading h2 {
+            font-size: clamp(29px, 4vw, 42px);
+            color: #142d4e;
+            margin: 14px 0;
+        }
+
+        .service-detail-heading p {
+            color: #647084;
+            line-height: 1.8;
+        }
+
+        .service-benefits {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-benefit {
+            padding: 30px;
+            border: 1px solid #e6ebf1;
+            border-radius: 12px;
+            transition: 0.3s ease;
+        }
+
+        .service-benefit:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(20, 45, 78, 0.08);
+            border-color: #b7c9df;
+        }
+
+        .service-benefit span {
+            font-size: 27px;
+            color: #315d8b;
+        }
+
+        .service-benefit h3 {
+            color: #173b67;
+            margin: 16px 0 10px;
+        }
+
+        .service-benefit p {
+            color: #647084;
+            line-height: 1.7;
+        }
+
+        .service-process {
+            background: #f4f7fb;
+        }
+
+        .service-process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .process-step {
+            padding: 25px;
+            background: #fff;
+            border-radius: 12px;
+        }
+
+        .process-step strong {
+            color: #315d8b;
+            font-size: 14px;
+        }
+
+        .process-step h3 {
+            color: #173b67;
+            margin: 13px 0;
+        }
+
+        .process-step p {
+            color: #647084;
+            line-height: 1.7;
+        }
+
+        .service-cta {
+            padding: 75px 25px;
+            background: #173b67;
+            color: #fff;
+            text-align: center;
+            border-radius: 16px;
+        }
+
+        .service-cta h2 {
+            font-size: clamp(28px, 4vw, 42px);
+            margin-bottom: 15px;
+        }
+
+        .service-cta p {
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+            color: #dce7f4;
+        }
+
+        .service-cta .service-button {
+            background: #fff;
+            color: #173b67;
+        }
+
+        @media (max-width: 850px) {
+            .service-hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-benefits {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .service-process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .service-hero {
+                padding: 65px 0;
+            }
+
+            .service-benefits,
+            .service-process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-detail-section {
+                padding: 60px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">
+                <span class="logo-mark">LS</span>
+                <span class="logo-name">LayoutSites</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="templates.html">Templates</a>
+                <a href="index.html#services">Custom Websites</a>
+                <a href="index.html#portfolio">Portfolio</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact" class="nav-cta">Let's Talk</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="service-hero">
+        <div class="container service-hero-grid">
+
+            <div class="service-hero-content">
+                <span class="eyebrow">CUSTOM WEBSITE DESIGN</span>
+
+                <h1>Websites designed around your business.</h1>
+
+                <p>
+                    Your website should do more than look good.
+                    It should communicate your brand, connect with
+                    your audience and help your business make a
+                    strong first impression.
+                </p>
+
+                <a href="index.html#contact" class="service-button">
+                    Start Your Project ↗
+                </a>
+            </div>
+
+            <div class="service-hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=85"
+                    alt="Professional website design displayed on a computer">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="service-detail-section">
+        <div class="container">
+
+            <div class="service-detail-heading">
+                <span class="eyebrow">OUR APPROACH</span>
+                <h2>Thoughtful design. Meaningful experiences.</h2>
+
+                <p>
+                    We design websites with a balance of visual appeal,
+                    clear communication and easy navigation. Every
+                    project starts with understanding your business
+                    and the people you want to reach.
+                </p>
+            </div>
+
+            <div class="service-benefits">
+
+                <article class="service-benefit">
+                    <span>✳</span>
+                    <h3>Unique to Your Brand</h3>
+                    <p>
+                        A design that reflects your business identity,
+                        style and personality instead of looking like
+                        every other website.
+                    </p>
+                </article>
+
+                <article class="service-benefit">
+                    <span>⌘</span>
+                    <h3>Responsive Layouts</h3>
+                    <p>
+                        Carefully designed layouts that adapt to
+                        desktop, tablet and mobile screens.
+                    </p>
+                </article>
+
+                <article class="service-benefit">
+                    <span>◇</span>
+                    <h3>Easy Navigation</h3>
+                    <p>
+                        Clear page structures that help visitors find
+                        the information they need without confusion.
+                    </p>
+                </article>
+
+                <article class="service-benefit">
+                    <span>◎</span>
+                    <h3>Consistent Branding</h3>
+                    <p>
+                        Coordinated colours, typography, imagery and
+                        visual elements for a professional appearance.
+                    </p>
+                </article>
+
+                <article class="service-benefit">
+                    <span>↗</span>
+                    <h3>Clear Calls to Action</h3>
+                    <p>
+                        Thoughtful placement of contact links and
+                        buttons to guide visitors towards taking action.
+                    </p>
+                </article>
+
+                <article class="service-benefit">
+                    <span>✦</span>
+                    <h3>Attention to Detail</h3>
+                    <p>
+                        Careful attention to spacing, readability,
+                        images and the small details that improve
+                        the overall experience.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="service-detail-section service-process">
+        <div class="container">
+
+            <div class="service-detail-heading">
+                <span class="eyebrow">HOW WE WORK</span>
+                <h2>From your idea to your website.</h2>
+                <p>
+                    A straightforward process that keeps your
+                    project organised from the first conversation
+                    to the final design.
+                </p>
+            </div>
+
+            <div class="service-process-grid">
+
+                <article class="process-step">
+                    <strong>STEP 01</strong>
+                    <h3>Discover</h3>
+                    <p>
+                        We learn about your business, audience,
+                        requirements and design preferences.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <strong>STEP 02</strong>
+                    <h3>Plan & Design</h3>
+                    <p>
+                        We plan the website structure and develop
+                        a visual direction for your project.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <strong>STEP 03</strong>
+                    <h3>Review</h3>
+                    <p>
+                        You review the proposed design and share
+                        feedback for the agreed revisions.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <strong>STEP 04</strong>
+                    <h3>Finalise</h3>
+                    <p>
+                        We prepare the approved design for the
+                        next stage of website development.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="service-detail-section">
+        <div class="container">
+
+            <div class="service-cta">
+                <h2>Let's create something that represents you.</h2>
+
+                <p>
+                    Tell us about your business and what you have
+                    in mind. We'll discuss your requirements and
+                    prepare a suitable project quotation.
+                </p>
+
+                <a href="index.html#contact" class="service-button">
+                    Request a Website Quote ↗
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-mark">LS</span>
+                    <span class="logo-name">LayoutSites</span>
+                </a>
+
+                <p>Custom Websites. Ready-Made Templates. Digital Growth.</p>
+            </div>
+
+            <div class="footer-links">
+                <span>EXPLORE</span>
+                <a href="index.html">Home</a>
+                <a href="templates.html">Templates</a>
+                <a href="index.html#services">Custom Websites</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
