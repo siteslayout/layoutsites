@@ -223,33 +223,91 @@
             }
         }
 
+/* Header button visibility */
+.mobile-header-button {
+    display: none;
+}
 
+.desktop-header-button {
+    display: inline-block;
+}
+
+/* Mobile header - matching homepage */
+@media (max-width: 700px) {
+
+    .header-inner {
+        min-height: 72px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 0;
+    }
+
+    .logo {
+        order: 1;
+        font-size: 19px;
+    }
+
+    .mobile-header-button {
+        display: inline-block;
+        order: 2;
+        margin-left: auto;
+        background: var(--navy);
+        color: var(--white);
+        padding: 10px 13px;
+        font-size: 11px;
+        border-radius: 7px;
+        font-weight: 700;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        display: flex;
+        overflow-x: auto;
+        padding: 10px 0 5px;
+        gap: 21px;
+    }
+
+    .main-nav a {
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .desktop-header-button {
+        display: none;
+    }
+}
     </style>
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header class="site-header">
-        <div class="container header-inner">
+   <header class="site-header">
+    <div class="container header-inner">
 
-            <a href="index.html" class="logo">
-                <span class="logo-mark">LS</span>
-                <span class="logo-name">LayoutSites</span>
-            </a>
+        <a href="index.html" class="logo">
+            <span class="logo-mark">LS</span>
+            <span class="logo-name">LayoutSites</span>
+        </a>
 
-            <nav class="main-nav">
-                <a href="index.html">Home</a>
-                <a href="templates.html">Templates</a>
-                <a href="index.html#services">Custom Websites</a>
-                <a href="index.html#portfolio">Portfolio</a>
-                <a href="index.html#about">About</a>
-                <a href="index.html#contact" class="header-button" style="color: var(--white);">Let's Talk</a>
-            </nav>
+        <a href="index.html#contact" class="header-button mobile-header-button">
+            Let's Talk
+        </a>
 
-        </div>
-    </header>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="templates.html">Templates</a>
+            <a href="index.html#services">Custom Websites</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact" class="header-button desktop-header-button">Let's Talk</a>
+        </nav>
 
+    </div>
+</header>
     <!-- HERO -->
     <section class="service-hero">
         <div class="container service-hero-grid">
