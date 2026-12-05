@@ -795,8 +795,7 @@ body {
 
 @media (max-width: 700px) {
 
-    /* Mobile header */
-    .container {
+   .container {
     width: 90%;
 }
 
@@ -805,11 +804,13 @@ body {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
+    justify-content: space-between;
     gap: 10px;
     padding: 12px 0;
 }
 
 .logo {
+    order: 1;
     font-size: 19px;
 }
 
@@ -827,8 +828,11 @@ body {
 }
 
 .header-button {
+    order: 2;
+    margin-left: auto;
     padding: 10px 13px;
     font-size: 11px;
+    flex-shrink: 0;
 }
     /* Shop benefits */
     .shop-benefits-inner {
