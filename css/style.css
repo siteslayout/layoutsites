@@ -807,13 +807,16 @@ a {
         font-size: 19px;
     }
 
-   .main-nav {
+  .main-nav {
     order: 3;
+    display: flex;
+    flex: 0 0 100%;
     width: 100%;
-    overflow-x: auto;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
     padding: 10px 0 5px;
     gap: 21px;
-    justify-content: center;
 }
 
     .main-nav a {
