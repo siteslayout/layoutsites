@@ -771,76 +771,88 @@ body {
 @media (max-width: 700px) {
     /* Mobile header - match homepage */
 
-.site-header .header-inner {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 72px;
-    gap: 10px;
-    padding: 12px 0;
-}
+@media (max-width: 700px) {
 
-.site-header .logo {
-    order: 1;
-    margin: 0;
-}
+    /* Mobile header */
+    .site-header .header-inner {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 72px;
+        gap: 10px;
+        padding: 12px 0;
+    }
 
-.site-header .header-button {
-    order: 2;
-    margin-left: auto;
-    flex-shrink: 0;
-}
+    .site-header .logo {
+        order: 1;
+        margin: 0;
+        font-size: 19px;
+        font-weight: 800;
+        letter-spacing: -0.8px;
+    }
 
-.site-header .main-nav {
-    order: 3;
-    width: 100%;
-    flex: 0 0 100%;
-}
-  .site-header .logo {
-    font-size: 19px;
-}
+    .site-header .logo-name {
+        font-size: 19px;
+        font-weight: 800;
+        letter-spacing: -0.8px;
+    }
 
-.site-header .logo-name {
-    font-size: 19px;
-}
+    .site-header .logo-mark {
+        width: 39px;
+        height: 39px;
+        border-radius: 10px;
+        font-size: 17px;
+    }
 
-.site-header .header-button {
-    padding: 10px 13px;
-    font-size: 11px;
-}
+    .site-header .header-button {
+        order: 2;
+        margin-left: auto;
+        flex-shrink: 0;
+        padding: 10px 13px;
+        font-size: 11px;
+        font-weight: 700;
+        border-radius: 7px;
+    }
 
-  .main-nav {
-    order: 3;
-    width: 100%;
-    overflow-x: auto;
-    padding: 10px 0 5px;
-    gap: 21px;
-  }
+    .site-header .main-nav {
+        order: 3;
+        width: 100%;
+        flex: 0 0 100%;
+        display: flex;
+        overflow-x: auto;
+        padding: 10px 0 5px;
+        gap: 21px;
+    }
 
-  .main-nav a {
-    white-space: nowrap;
-    font-size: 11px;
-  }
-  .shop-benefits-inner {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
+    .site-header .main-nav a {
+        white-space: nowrap;
+        font-size: 11px;
+    }
 
-  .shop-custom-cta h2 {
-    font-size: 31px;
-  }
+    /* Shop benefits */
+    .shop-benefits-inner {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 
-  .footer-main {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
+    /* Custom CTA */
+    .shop-custom-cta h2 {
+        font-size: 31px;
+    }
 
-  .footer-bottom {
-    flex-direction: column;
-    gap: 10px;
-  }
+    /* Footer */
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
 }
 
     /* FOOTER LOGO FIX */
