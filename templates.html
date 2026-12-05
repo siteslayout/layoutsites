@@ -72,14 +72,14 @@ body {
 }
 
 .header-inner {
-  max-width: 1200px;
-  min-height: 82px;
-  margin: 0 auto;
-  padding: 0 30px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
+    max-width: 1200px;
+    min-height: 82px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
 }
 
 .logo {
@@ -110,13 +110,16 @@ body {
 }
 
 .header-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
     background: var(--blue);
     color: var(--white);
     padding: 12px 21px;
     border-radius: 7px;
     font-size: 13px;
     font-weight: 700;
-    transition: 0.2s;
+    white-space: nowrap;
 }
 
 .main-nav a.header-button,
