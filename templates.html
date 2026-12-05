@@ -63,17 +63,26 @@ body {
 
 /* HEADER */
 
-.site-header {
-  width: 100%;
-  background: var(--white);
-  border-bottom: 1px solid #E2E8F0;
-  position: relative;
-  z-index: 10;
-}
+
 
 .container {
     width: min(1160px, 90%);
     margin: auto;
+}
+
+/* HEADER - MATCH HOMEPAGE */
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.site-header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .header-inner {
@@ -95,18 +104,28 @@ body {
     white-space: nowrap;
 }
 
+.logo-mark {
+    width: 39px;
+    height: 39px;
+    border-radius: 10px;
+    background: var(--navy);
+    color: var(--white);
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
 .main-nav {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
-    gap: 25px;
+    gap: 28px;
 }
 
 .main-nav a {
     color: var(--muted);
     font-size: 16px;
     font-weight: 600;
-    white-space: nowrap;
     transition: color 0.2s;
 }
 
@@ -115,27 +134,24 @@ body {
 }
 
 .header-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
     background: var(--blue);
     color: var(--white);
     padding: 12px 21px;
     border-radius: 7px;
     font-size: 13px;
     font-weight: 700;
-    white-space: nowrap;
-}
-
-.main-nav a.header-button,
-.main-nav a.header-button:hover {
-    color: var(--white);
+    transition: 0.2s;
 }
 
 .header-button:hover {
     background: var(--blue-dark);
     transform: translateY(-2px);
 }
+
+
+
+
+
 /* HERO */
 
 .shop-hero {
@@ -776,68 +792,44 @@ body {
 
 /* MOBILE BOTTOM SECTIONS */
 
-@media (max-width: 700px) {
-    /* Mobile header - match homepage */
 
 @media (max-width: 700px) {
 
     /* Mobile header */
-    .site-header .header-inner {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        min-height: 72px;
-        gap: 10px;
-        padding: 12px 0;
-    }
-
-    .site-header .logo {
-        order: 1;
-        margin: 0;
-        font-size: 19px;
-        font-weight: 800;
-        letter-spacing: -0.8px;
-    }
-
-  .site-header .logo-name {
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: -0.8px;
+    .container {
+    width: 90%;
 }
-    .site-header .logo-mark {
-        width: 39px;
-        height: 39px;
-        border-radius: 10px;
-        font-size: 17px;
-    }
 
-    .site-header .header-button {
-        order: 2;
-        margin-left: auto;
-        flex-shrink: 0;
-        padding: 10px 13px;
-        font-size: 11px;
-        font-weight: 700;
-        border-radius: 7px;
-    }
+.header-inner {
+    min-height: 72px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+}
 
-    .site-header .main-nav {
-        order: 3;
-        width: 100%;
-        flex: 0 0 100%;
-        display: flex;
-        overflow-x: auto;
-        padding: 10px 0 5px;
-        gap: 21px;
-    }
+.logo {
+    font-size: 19px;
+}
 
-    .site-header .main-nav a {
-        white-space: nowrap;
-        font-size: 11px;
-    }
+.main-nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding: 10px 0 5px;
+    gap: 21px;
+}
 
+.main-nav a {
+    white-space: nowrap;
+    font-size: 11px;
+}
+
+.header-button {
+    padding: 10px 13px;
+    font-size: 11px;
+}
     /* Shop benefits */
     .shop-benefits-inner {
         grid-template-columns: 1fr;
@@ -1152,23 +1144,23 @@ body {
   <header class="site-header">
     <div class="container header-inner">
 
-     <a href="index.html" class="logo">
-    <span class="logo-mark">LS</span>
-    <span class="logo-name">LayoutSites</span>
-</a>
+        <a href="index.html" class="logo">
+            <span class="logo-mark">LS</span>
+            <span class="logo-name">LayoutSites</span>
+        </a>
 
-      <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="templates.html">Templates</a>
-        <a href="index.html#services">Custom Websites</a>
-        <a href="index.html#portfolio">Portfolio</a>
-        <a href="index.html#about">About</a>
-       
-      </nav>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="templates.html">Templates</a>
+            <a href="index.html#services">Custom Websites</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="index.html#about">About</a>
+        </nav>
 
-      <a href="index.html#contact" class="header-button">Let's Talk <span>↗</span></a>
+        <a href="index.html#contact" class="header-button">Let's Talk <span>↗</span></a>
+
     </div>
-  </header>
+</header>
 
   <main>
 
