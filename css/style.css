@@ -813,6 +813,7 @@ a {
         overflow-x: auto;
         padding: 10px 0 5px;
         gap: 21px;
+       justify-content: center;
     }
 
     .main-nav a {
