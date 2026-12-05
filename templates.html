@@ -771,17 +771,21 @@ body {
 @media (max-width: 700px) {
     /* Mobile header - match homepage */
 
-  .header-inner {
+ .header-inner {
     min-height: 72px;
+    display: flex;
     flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
     gap: 10px;
     padding: 12px 0;
-  }
+}
 
   .logo {
     order: 1;
+    margin-right: auto;
     font-size: 19px;
-  }
+}
 
   .header-button {
     order: 2;
