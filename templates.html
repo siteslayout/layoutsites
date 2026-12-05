@@ -91,44 +91,43 @@ body {
 }
 
 .main-nav {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
 }
 
 .main-nav a {
-  color: var(--text);
-  font-size: 15px;
-  font-weight: 600;
-  white-space: nowrap;
-  transition: color 0.2s ease;
+    color: var(--muted);
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.2s;
 }
 
 .main-nav a:hover {
-  color: var(--blue);
+    color: var(--blue);
 }
 
-.main-nav .nav-cta,
-.nav-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--blue);
-  color: var(--white) !important;
-  padding: 12px 23px;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 700;
-  transition: background 0.2s ease;
+.header-button {
+    background: var(--blue);
+    color: var(--white);
+    padding: 12px 21px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s;
 }
 
-.main-nav .nav-cta:hover,
-.nav-cta:hover {
-  background: var(--navy);
-  color: var(--white) !important;
+.main-nav a.header-button,
+.main-nav a.header-button:hover {
+    color: var(--white);
 }
 
+.header-button:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
 /* HERO */
 
 .shop-hero {
@@ -1094,7 +1093,7 @@ body {
         <a href="index.html#contact">Contact</a>
       </nav>
 
-      <a href="index.html#contact" class="nav-cta">Let's Talk</a>
+      <a href="index.html#contact" class="header-button">Let's Talk</a>
 
     </div>
   </header>
