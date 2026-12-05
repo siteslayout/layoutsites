@@ -771,28 +771,33 @@ body {
 @media (max-width: 700px) {
     /* Mobile header - match homepage */
 
- .header-inner {
-    min-height: 72px;
+.site-header .header-inner {
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: space-between;
+    min-height: 72px;
     gap: 10px;
     padding: 12px 0;
 }
 
-  .logo {
+.site-header .logo {
     order: 1;
-    margin-right: auto;
-    font-size: 19px;
+    margin: 0;
 }
 
-  .header-button {
+.site-header .header-button {
     order: 2;
     margin-left: auto;
-    padding: 10px 13px;
-    font-size: 11px;
-  }
+    flex-shrink: 0;
+}
+
+.site-header .main-nav {
+    order: 3;
+    width: 100%;
+    flex: 0 0 100%;
+}
 
   .main-nav {
     order: 3;
