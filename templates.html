@@ -769,6 +769,39 @@ body {
 /* MOBILE BOTTOM SECTIONS */
 
 @media (max-width: 700px) {
+    /* Mobile header - match homepage */
+
+  .header-inner {
+    min-height: 72px;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+  }
+
+  .logo {
+    order: 1;
+    font-size: 19px;
+  }
+
+  .header-button {
+    order: 2;
+    margin-left: auto;
+    padding: 10px 13px;
+    font-size: 11px;
+  }
+
+  .main-nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding: 10px 0 5px;
+    gap: 21px;
+  }
+
+  .main-nav a {
+    white-space: nowrap;
+    font-size: 11px;
+  }
   .shop-benefits-inner {
     grid-template-columns: 1fr;
     gap: 20px;
